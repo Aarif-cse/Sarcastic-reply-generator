@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hinglish Humor — Sarcasm & Dark Jokes Generator</title>
+  <meta name="description" content="Generate witty Hinglish sarcastic replies and dark humor jokes for everyday conversations. Your sarcastic dost and dark inner voice." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Dark Mode Toggle -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+    <span class="theme-icon" id="themeIcon">🌙</span>
+  </button>
+
+  <main class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">
+        <span class="title-accent">🔥</span> Hinglish Humor Engine
+      </h1>
+      <p class="subtitle">Tera sarcastic dost + dark inner voice — sab ek jagah.</p>
+    </header>
+
+    <!-- Generator Tabs -->
+    <div class="tabs">
+      <button class="tab active" id="tabSarcasm" data-tab="sarcasm">
+        <span class="tab-emoji">😏</span> Sarcasm Reply
+      </button>
+      <button class="tab" id="tabDark" data-tab="dark">
+        <span class="tab-emoji">🖤</span> Dark Humor
+      </button>
+    </div>
+
+    <!-- Input Section -->
+    <div class="input-section" id="inputSection">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="userInput"
+          class="input-field"
+          placeholder="Type kuch bhi — roast ready hai..."
+          maxlength="200"
+          autocomplete="off"
+        />
+        <span class="char-count" id="charCount">0/200</span>
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+      <button class="btn btn-primary" id="btnGenerate">
+        <span class="btn-icon">⚡</span>
+        <span id="btnGenerateText">Generate Sarcasm</span>
+      </button>
+      <button class="btn btn-secondary" id="btnRandom">
+        <span class="btn-icon">🎲</span> Random
+      </button>
+    </div>
+
+    <!-- Output Card -->
+    <div class="output-card hidden" id="outputCard">
+      <div class="output-label" id="outputLabel">😏 Sarcastic Reply</div>
+      <p class="output-text" id="outputText"></p>
+      <div class="output-actions">
+        <button class="action-btn" id="btnCopy" title="Copy">
+          <span>📋</span> Copy
+        </button>
+        <button class="action-btn" id="btnRegenerate" title="Regenerate">
+          <span>🔄</span> Again
+        </button>
+        <button class="action-btn" id="btnFavorite" title="Save Favorite">
+          <span id="favIcon">🤍</span> Save
+        </button>
+        <button class="action-btn" id="btnShare" title="Share">
+          <span>📤</span> Share
+        </button>
+      </div>
+    </div>
+
+    <!-- Favorites Panel -->
+    <div class="favorites-section hidden" id="favoritesSection">
+      <div class="favorites-header">
+        <h2 class="favorites-title">💾 Saved Favorites</h2>
+        <button class="action-btn" id="btnClearFavorites">🗑️ Clear All</button>
+      </div>
+      <ul class="favorites-list" id="favoritesList"></ul>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
